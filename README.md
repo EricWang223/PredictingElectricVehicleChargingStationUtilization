@@ -153,7 +153,7 @@ Every feature in the XGBoost pipeline was motivated by a specific EDA finding:
 ---
 
 ## 🗂️ Repository Structure
-
+```
 ├── DSCI_521_Project.ipynb       # Main project notebook (data cleaning, EDA, regression models)
 ├── EDA.ipynb                    # Extended EDA (time series, Lorenz/Gini, VIF, normality tests)
 ├── ridge_regression.ipynb       # Ridge Regression — aggregate network-level forecasting
@@ -164,6 +164,7 @@ Every feature in the XGBoost pipeline was motivated by a specific EDA finding:
 ├── uv.lock                      # Locked dependency versions for reproducibility
 ├── .gitignore                   # Git ignore rules
 └── .python-version              # Python version specification
+```
 ---
 
 ## ⚙️ Setup
